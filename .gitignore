@@ -1,0 +1,8 @@
+.notifications_state.json
+.notifications_browser_state.json
+.teams_browser_data/
+.sound_cache/
+.env
+__pycache__/
+*.pyc
+.venv/
